@@ -64,7 +64,7 @@ function ProjectCard({
         style={{ background: project.accentColor }}
       />
 
-      <div className="relative overflow-hidden rounded-[28px] glass-strong p-5 shadow-premium sm:p-8 glow-border">
+      <div className="relative overflow-hidden rounded-[28px] glass-strong p-4 shadow-premium sm:p-8 glow-border">
         <div className="grid items-start gap-8 lg:grid-cols-2 lg:gap-12">
 
           {/* ── Screenshot — THE real image, full and uncropped ── */}
@@ -201,7 +201,7 @@ function ScreenshotCard({ project }: { project: Project }) {
           {!hasError ? (
             <img
               src={project.screenshot}
-              alt={`${project.title} — full homepage`}
+              alt={`${project.title} ��� full homepage`}
               loading="lazy"
               onError={() => setHasError(true)}
               className="block w-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"

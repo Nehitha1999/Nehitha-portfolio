@@ -17,7 +17,7 @@ function parseStatValue(s: Stat): { num: number; suffix: string } {
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-screen pt-32 sm:pt-36">
+    <section id="home" className="relative min-h-[100dvh] overflow-x-clip px-0 pt-24 sm:pt-28 lg:pt-32">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8">
         <div className="relative z-10 text-center lg:text-left">
           <motion.div
@@ -37,7 +37,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            className="font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl"
+            className="break-words font-display text-3xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
           >
             Building Beautiful{' '}
             <span className="text-gradient">Frontend Experiences</span>{' '}
@@ -105,7 +105,7 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="relative mx-auto hidden h-[460px] w-full max-w-md lg:block"
+          className="relative mx-auto block h-[360px] w-full max-w-md sm:h-[410px] lg:h-[460px]"
         >
           <div className="absolute left-1/2 top-1/2 h-56 w-56 -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-primary/30 to-accent/30 blur-2xl" />
           <motion.div
@@ -122,15 +122,20 @@ export function Hero() {
           </motion.div>
 
           {floatCards.map((c, i) => {
-            const positions = ['left-0 top-6', 'right-0 top-16', 'left-4 bottom-10', 'right-4 bottom-20'];
+            const positions = [
+              'left-0 top-4 sm:left-2 sm:top-8',
+              'right-0 top-8 sm:right-2 sm:top-12',
+              'left-0 bottom-8 sm:left-4 sm:bottom-10',
+              'right-0 bottom-12 sm:right-4 sm:bottom-20',
+            ];
             return (
               <motion.div
                 key={c.label}
-                className={`absolute ${positions[i]} flex items-center gap-2.5 rounded-2xl glass-strong px-3.5 py-2.5 shadow-premium`}
+                className={`absolute ${positions[i]} z-10 flex max-w-[45%] items-center gap-1.5 rounded-2xl glass-strong px-2 py-2 shadow-premium sm:gap-2.5 sm:px-3.5 sm:py-2.5`}
                 animate={{ y: [0, i % 2 === 0 ? -16 : 16, 0] }}
                 transition={{ duration: 5 + i, repeat: Infinity, ease: 'easeInOut', delay: c.delay }}
               >
-                <span className={`flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br ${c.color} text-white`}>
+                <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br ${c.color} text-white sm:h-8 sm:w-8 sm:rounded-xl`}>
                   <c.icon className="h-4 w-4" />
                 </span>
                 <span className="text-xs font-semibold">{c.label}</span>
