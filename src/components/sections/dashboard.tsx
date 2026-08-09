@@ -75,7 +75,7 @@ export function Dashboard() {
           <div className="relative mt-6 rounded-2xl glass-card p-5">
             <h3 className="mb-3 font-display text-sm font-semibold">Technologies Used</h3>
             <div className="flex flex-wrap gap-2">
-              {['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'GSAP', 'Lenis', 'Shadcn UI', 'Supabase', 'Recharts', 'Three.js', 'Next.js'].map((tech) => (
+              {['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Framer Motion', 'GSAP', 'Lenis', 'Shadcn UI', 'REST APIs', 'Recharts', 'Three.js', 'Next.js'].map((tech) => (
                 <span
                   key={tech}
                   className="rounded-xl border border-border/60 bg-background/40 px-3 py-1.5 text-xs font-medium text-foreground/80"

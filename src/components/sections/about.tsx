@@ -38,7 +38,7 @@ export function About() {
             <p>
               My goal is to build digital experiences that not only look premium but also provide
               exceptional usability and performance. I work with technologies like React, TypeScript,
-              Tailwind CSS, and Supabase to bring ideas to life.
+              Tailwind CSS and modern web APIs to bring ideas to life.
             </p>
           </motion.div>
 

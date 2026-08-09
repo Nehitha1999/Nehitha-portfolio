@@ -96,7 +96,7 @@ export const skillCategories: SkillCategory[] = [
     title: 'Backend Skills',
     icon: Database,
     accent: 'from-emerald-500 to-green-500',
-    skills: ['Supabase', 'REST API'],
+    skills: ['REST API', 'API Integration']
   },
   {
     id: 'tools',
@@ -157,10 +157,10 @@ export const projects: Project[] = [
       'Modern UI/UX',
       'Fully Responsive',
       'Performance Optimized',
-      'Built with React + TypeScript + Tailwind CSS + Supabase',
+      'Built with React + TypeScript + Tailwind CSS + API integration',
       'Production-Ready Architecture',
     ],
-    tags: ['React', 'Tailwind CSS', 'Supabase', 'Framer Motion'],
+    tags: ['React', 'Tailwind CSS', 'API integration', 'Framer Motion'],
     liveUrl: 'https://sweet-crumble-artisan-bakery.vercel.app/',
     gradient: 'from-amber-500 via-orange-500 to-rose-500',
     accentColor: 'hsl(35 90% 55%)',
@@ -180,12 +180,12 @@ export const projects: Project[] = [
       uiDesign:
         'Crafted a warm palette of amber, cream, and chocolate tones with glassmorphic product cards, smooth hover states, and appetizing imagery placement.',
       development:
-        'Built with React, TypeScript, and Tailwind CSS. Used Framer Motion for page transitions and micro-interactions. Supabase listed as a backend skill for data modeling.',
+        'Built with React, TypeScript, and Tailwind CSS. Used Framer Motion for page transitions and micro-interactions. API integration listed as a backend skill for data modeling.',
       challenges:
         'Balancing visual richness with performance — keeping the image-heavy storefront fast through lazy loading, code splitting, and optimized assets.',
       results:
         'A polished, production-ready storefront that elevates the bakery brand and provides a delightful, responsive online ordering experience.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Supabase', 'Vite'],
+      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'API integration', 'Vite'],
     },
   },
   // {
@@ -209,7 +209,7 @@ export const projects: Project[] = [
   //     'Modern UI/UX',
   //     'Fully Responsive',
   //     'Performance Optimized',
-  //     'Built with React + TypeScript + Tailwind CSS + Supabase',
+  //     'Built with React + TypeScript + Tailwind CSS + API integration',
   //     'Production-Ready Architecture',
   //   ],
   //   tags: ['React', 'TypeScript', 'Tailwind CSS', 'GSAP'],
@@ -262,10 +262,10 @@ export const projects: Project[] = [
       'Modern UI/UX',
       'Fully Responsive',
       'Performance Optimized',
-      'Built with React + TypeScript + Tailwind CSS + Supabase',
+      'Built with React + TypeScript + Tailwind CSS + API integration',
       'Production-Ready Architecture',
     ],
-    tags: ['React', 'TypeScript', 'Supabase', 'Recharts'],
+    tags: ['React', 'TypeScript', 'API integration', 'Recharts'],
     liveUrl: 'https://spice-garden-restaurant-gilt.vercel.app/',
     gradient: 'from-red-500 via-rose-500 to-fuchsia-500',
     accentColor: 'hsl(350 85% 55%)',
@@ -285,12 +285,12 @@ export const projects: Project[] = [
       uiDesign:
         'Designed a rich, appetizing palette of red, rose, and fuchsia for the storefront, and a clean dark dashboard with data viz for analytics.',
       development:
-        'Built with React, TypeScript, and Recharts for data visualization. Supabase listed as a backend skill for data modeling and API design.',
+        'Built with React, TypeScript, and Recharts for data visualization. API integration listed as a backend skill for data modeling and API design.',
       challenges:
         'Integrating a data-rich dashboard alongside a visually rich storefront while keeping both fast, responsive, and cohesive in design language.',
       results:
         'A production-grade restaurant platform that enhances the dining experience and gives operators real business insight through analytics.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Recharts', 'Supabase', 'Framer Motion'],
+      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Recharts', 'API integration', 'Framer Motion'],
     },
   },
   {
@@ -346,7 +346,7 @@ export const projects: Project[] = [
         'Balancing a warm, welcoming feel with the clinical trust and professionalism patients expect from a healthcare provider.',
       results:
         'A production-grade healthcare platform that enhances patient experience and helps the clinic establish a strong, credible online presence.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Supabase'],
+      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'API integration'],
     },
   },
 ];
@@ -363,7 +363,7 @@ export const services: Service[] = [
   { title: 'Landing Page Development', description: 'High-converting landing pages optimized for marketing campaigns, product launches, and lead generation.', icon: Rocket, accent: 'from-cyan-500 to-blue-500' },
   { title: 'Dashboard Development', description: 'Modern admin dashboards with analytics, reports, charts, CRUD operations, authentication, and role-based access.', icon: BarChart3, accent: 'from-fuchsia-500 to-pink-500' },
   { title: 'Website Redesign', description: 'Transform outdated websites into modern, responsive, premium user experiences.', icon: Palette, accent: 'from-violet-500 to-purple-500' },
-  { title: 'Supabase Integration', description: 'Authentication, database integration, storage, real-time data, contact forms, and backend functionality using Supabase.', icon: Database, accent: 'from-emerald-500 to-green-500' },
+  { title: 'API integration Integration', description: 'Authentication, database integration, storage, real-time data, contact forms, and backend functionality using API integration.', icon: Database, accent: 'from-emerald-500 to-green-500' },
   { title: 'UI Implementation', description: 'Convert Figma designs into pixel-perfect React applications with reusable components and smooth animations.', icon: Monitor, accent: 'from-amber-500 to-orange-500' },
 ];
 
@@ -470,7 +470,7 @@ export const pricingPlans: PricingPlan[] = [
     name: 'Professional Business Website',
     price: '₹9,999',
     delivery: '2–3 Weeks',
-    features: ['Up to 12 Pages', 'Premium UI/UX', 'Admin Dashboard', 'Supabase Integration', 'Authentication', 'CRUD Operations', 'Performance Optimization', 'SEO Optimization', 'Responsive Design', 'Deployment', '30 Days Support', '5 Free Revisions'],
+    features: ['Up to 12 Pages', 'Premium UI/UX', 'Admin Dashboard', 'API integration Integration', 'Authentication', 'CRUD Operations', 'Performance Optimization', 'SEO Optimization', 'Responsive Design', 'Deployment', '30 Days Support', '5 Free Revisions'],
     popular: true,
     accent: 'from-indigo-500 to-fuchsia-500',
     cta: 'Hire Me',
@@ -480,7 +480,7 @@ export const pricingPlans: PricingPlan[] = [
     price: '₹14,999',
     priceNote: 'Starting from',
     delivery: 'Custom Timeline',
-    features: ['Fully Custom Solution', 'Advanced Dashboard', 'Authentication', 'Supabase Backend', 'Real-time Features', 'API Integration', 'Premium Animations', 'Performance Optimization', 'Deployment', '60 Days Support', 'Unlimited Consultation'],
+    features: ['Fully Custom Solution', 'Advanced Dashboard', 'Authentication', 'API integration Backend', 'Real-time Features', 'API Integration', 'Premium Animations', 'Performance Optimization', 'Deployment', '60 Days Support', 'Unlimited Consultation'],
     popular: false,
     accent: 'from-amber-500 to-rose-500',
     cta: "Let's Talk",
