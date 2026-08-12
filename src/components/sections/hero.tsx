@@ -17,8 +17,8 @@ function parseStatValue(s: Stat): { num: number; suffix: string } {
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-screen pt-32 sm:pt-36">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pb-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8">
+    <section id="home" className="relative min-h-[auto] overflow-hidden pt-28 sm:min-h-screen sm:pt-36">
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-10 px-4 pb-16 sm:gap-12 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8 lg:px-4">
         <div className="relative z-10 text-center lg:text-left">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

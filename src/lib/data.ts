@@ -269,7 +269,7 @@ export const projects: Project[] = [
     liveUrl: 'https://spice-garden-restaurant-gilt.vercel.app/',
     gradient: 'from-red-500 via-rose-500 to-fuchsia-500',
     accentColor: 'hsl(350 85% 55%)',
-    screenshot: '/images/projects/imagecopy.png',
+    screenshot: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/restaurant%20.png-CyzbRDXYXm8zh9M4FsmUTHDjWp5MN6.png',
     emoji: '🍽️',
     caseStudy: {
       overview:

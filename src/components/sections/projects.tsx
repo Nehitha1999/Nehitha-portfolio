@@ -201,11 +201,11 @@ function ScreenshotCard({ project }: { project: Project }) {
           {!hasError ? (
             <img
               src={project.screenshot}
-              alt={`${project.title} — full homepage`}
+              alt={`${project.title} ��� full homepage`}
               loading="lazy"
               onError={() => setHasError(true)}
-              className="block w-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
-              style={{ aspectRatio: '16 / 10' }}
+              className="block h-auto max-h-[32rem] w-full object-contain object-top transition-transform duration-700 hover:scale-[1.03]"
+              style={{ aspectRatio: 'auto' }}
             />
           ) : (
             <FallbackMockup project={project} />

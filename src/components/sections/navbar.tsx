@@ -47,7 +47,7 @@ export function Navbar() {
     >
       <nav
         className={cn(
-          'flex w-full max-w-6xl items-center justify-between rounded-2xl px-4 py-2.5 transition-all duration-300 sm:px-5',
+          'flex w-full min-w-0 max-w-6xl items-center justify-between rounded-2xl px-3 py-2.5 transition-all duration-300 sm:px-5',
           scrolled ? 'glass-strong shadow-premium' : 'border border-transparent',
         )}
       >
